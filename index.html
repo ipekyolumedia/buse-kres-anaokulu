@@ -886,7 +886,7 @@ function show(i,dir){steps.forEach((s,j)=>{s.classList.toggle('on',j===i);s.clas
   if(i===4)$('#recap').innerHTML=data().map(r=>`<div><span>${r[0]}</span><b>${esc(r[1])}</b></div>`).join('');
   if(i===4) fnav.style.display='flex', nxt.style.display='none'; else nxt.style.display='';
   if(i===5) fnav.style.display='none';
-  const top=form.getBoundingClientRect().top; if(top<0||top>innerHeight*.6)form.scrollIntoView({behavior:RM?'auto':'smooth',block:'start'});
+  const top=form.getBoundingClientRect().top; if(dir!==0&&(top<0||top>innerHeight*.6))form.scrollIntoView({behavior:RM?'auto':'smooth',block:'start'});
   const f=$('input,textarea',steps[i]); if(f&&dir!==0)setTimeout(()=>f.focus({preventScroll:true}),RM?0:350)}
 function go(dir){if(dir>0&&!check(cur))return;show(Math.max(0,Math.min(5,cur+dir)),dir)}
 nxt.addEventListener('click',()=>go(1)); back.addEventListener('click',()=>go(-1));
