@@ -194,7 +194,7 @@ dialog.lb .x{position:fixed;top:18px;right:18px;width:48px;height:48px;border-ra
 .arrows button:hover{background:var(--ink);color:#fff}
 .arrows button:disabled{opacity:.35;pointer-events:none}
 .arrows svg{width:20px;height:20px}
-.track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:6px var(--pad) 30px;margin:0 calc(var(--pad)*-1);cursor:grab;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+.track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:6px var(--pad) 30px;margin:0 calc(var(--pad)*-1);cursor:grab;overscroll-behavior-x:contain;scroll-padding-inline:var(--pad);-webkit-overflow-scrolling:touch}
 .track::-webkit-scrollbar{display:none}
 .track.drag{cursor:grabbing;scroll-snap-type:none}
 .track.drag *{user-select:none;pointer-events:none}
@@ -837,8 +837,10 @@ lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
 const tr=$('#track'), cards=$$('.rcard',tr), dots=$('#dots');
 cards.forEach(()=>dots.appendChild(document.createElement('i')));
 const step=()=>cards[0].getBoundingClientRect().width+18;
-$('#prev').onclick=()=>tr.scrollBy({left:-step(),behavior:RM?'auto':'smooth'});
-$('#next').onclick=()=>tr.scrollBy({left:step(),behavior:RM?'auto':'smooth'});
+const idx=()=>Math.round(tr.scrollLeft/step());
+const toCard=i=>{i=Math.max(0,Math.min(cards.length-1,i));tr.scrollTo({left:Math.min(i*step(),tr.scrollWidth-tr.clientWidth),behavior:RM?'auto':'smooth'})};
+$('#prev').onclick=()=>toCard(idx()-1);
+$('#next').onclick=()=>toCard(idx()+1);
 function upd(){const max=tr.scrollWidth-tr.clientWidth;$('#prev').disabled=tr.scrollLeft<4;$('#next').disabled=tr.scrollLeft>max-4;
   const i=Math.round(tr.scrollLeft/step());$$('i',dots).forEach((d,j)=>d.classList.toggle('on',j===Math.min(i,cards.length-1)))}
 tr.addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true});upd();addEventListener('resize',upd);
@@ -857,7 +859,7 @@ let cur=0;
 // günler: önümüzdeki 10 iş günü
 const gunAd=['Pazar','Pazartesi','Salı','Çarşamba','Perşembe','Cuma','Cumartesi'], ayAd=['Oca','Şub','Mar','Nis','May','Haz','Tem','Ağu','Eyl','Eki','Kas','Ara'];
 const days=$('#days'); let d=new Date(now); d.setDate(d.getDate()+1); let n=0;
-while(n<10){const w=d.getDay(); if(w>0&&w<6){const id='g'+n, v=`${d.getDate()} ${ayAd[d.getMonth()]} ${gunAd[w]}`;
+while(n<10){const w=d.getDay(); if(w>0&&w<6){const id='g'+n, v=`${gunAd[w]} ${d.getDate()} ${ayAd[d.getMonth()]}`;
   days.insertAdjacentHTML('beforeend',`<div class="chip"><input type="radio" name="gun" id="${id}" value="${v}"><label for="${id}"><small>${gunAd[w].slice(0,3)}</small><b>${d.getDate()}</b><small>${ayAd[d.getMonth()]}</small></label></div>`);n++}
   d.setDate(d.getDate()+1)}
 const val=nm=>{const c=$(`[name="${nm}"]:checked`,form);return c?c.value:''};
