@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Buse Kreş Anaokulu — Etlik, Keçiören | 2–6 Yaş Okul Öncesi</title>
+<meta name="description" content="Buse Kreş Anaokulu: Etlik, Keçiören'de 2–6 yaş okul öncesi eğitim. Çift dilli eğitim, Orman Okulu, STEM ve robotik kodlama. Ön kayıt ve tanışma ziyareti.">
+<meta name="theme-color" content="#FBF7F1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-50 -40 100 80'%3E%3Cpath fill='%23A3285F' d='M-2 -4C-14 -34-44-40-46-20C-48-4-26 4-2 0ZM-2 2C-22 6-38 20-30 32C-22 42-8 26-2 6ZM2 -4C14 -34 44-40 46-20C48-4 26 4 2 0ZM2 2C22 6 38 20 30 32C22 42 8 26 2 6Z'/%3E%3Cellipse fill='%232A1225' rx='3' ry='16' cy='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..650;1,9..144,300..600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/cephe-dikey.webp">
+<style>
+:root{
+  --ivory:#FBF7F1; --paper:#F4ECE1; --ink:#2A1225; --plum:#5B1A43; --berry:#A3285F; --blush:#F5E3E9;
+  --gold:#B08A4E; --gold-soft:#E9DCC4; --muted:#6C5866; --line:rgba(42,18,37,.12);
+  --serif:"Fraunces", "Times New Roman", serif; --sans:"Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --r:22px; --ease:cubic-bezier(.22,.8,.24,1); --pad:clamp(20px,5vw,72px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--ivory);color:var(--ink);font-size:17px;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+:focus-visible{outline:2px solid var(--berry);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:10px;z-index:100}
+.skip:focus{left:8px}
+.wrap{width:min(1240px,100%);margin:0 auto;padding:0 var(--pad)}
+.eyebrow{font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:600;display:inline-flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor}
+h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.02em;line-height:1.04;font-variation-settings:"opsz" 120}
+h2{font-size:clamp(36px,5.4vw,72px)}
+h2 em,h1 em{font-style:italic;color:var(--berry);font-weight:350}
+.lead{font-size:clamp(17px,1.5vw,19px);color:var(--muted);max-width:56ch}
+/* grain */
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+/* progress */
+.progress{position:fixed;top:0;left:0;height:2px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--gold),var(--berry));z-index:80}
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:600;font-size:15.5px;text-decoration:none;transition:transform .5s var(--ease),background .3s,color .3s,box-shadow .4s;will-change:transform;white-space:nowrap}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-dark{background:var(--ink);color:var(--ivory);box-shadow:0 14px 30px -14px rgba(42,18,37,.55)}
+.btn-dark:hover{background:var(--plum)}
+.btn-line{border:1px solid var(--line);background:rgba(255,255,255,.55);backdrop-filter:blur(6px)}
+.btn-line:hover{border-color:var(--ink)}
+.btn-berry{background:var(--berry);color:#fff;box-shadow:0 14px 30px -14px rgba(163,40,95,.6)}
+.btn-berry:hover{background:var(--plum)}
+.btn .arr{transition:transform .4s var(--ease)}
+.btn:hover .arr{transform:translateX(4px)}
+/* header */
+.hdr{position:fixed;top:0;left:0;right:0;z-index:60;transition:background .4s,box-shadow .4s,transform .5s var(--ease)}
+.hdr.scrolled{background:rgba(251,247,241,.86);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);box-shadow:0 1px 0 var(--line)}
+.hdr.hide{transform:translateY(-100%)}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;height:78px;gap:20px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo svg{width:40px;height:32px}
+.logo b{font-family:var(--serif);font-size:27px;font-weight:450;letter-spacing:-.01em;line-height:1}
+.logo small{display:block;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+.nav{display:flex;gap:30px;align-items:center}
+.nav a{text-decoration:none;font-size:15px;font-weight:500;position:relative;padding:6px 0}
+.nav a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:100%;background:var(--berry);transform:scaleX(0);transform-origin:right;transition:transform .5s var(--ease)}
+.nav a:hover::after{transform:scaleX(1);transform-origin:left}
+.menu-btn{display:none;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);align-items:center;justify-content:center}
+.menu-btn span{display:block;width:18px;height:1.5px;background:var(--ink);position:relative;transition:.3s}
+.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0;width:18px;height:1.5px;background:var(--ink);transition:.3s}
+.menu-btn span::before{top:-6px}.menu-btn span::after{top:6px}
+.menu-open .menu-btn span{background:transparent}
+.menu-open .menu-btn span::before{top:0;transform:rotate(45deg)}
+.menu-open .menu-btn span::after{top:0;transform:rotate(-45deg)}
+.mobile-nav{position:fixed;inset:0;z-index:55;background:var(--ivory);display:flex;flex-direction:column;justify-content:center;padding:100px var(--pad) 40px;gap:6px;clip-path:circle(0% at calc(100% - 46px) 39px);transition:clip-path .7s var(--ease);visibility:hidden}
+.menu-open .mobile-nav{clip-path:circle(150% at calc(100% - 46px) 39px);visibility:visible}
+.mobile-nav a{font-family:var(--serif);font-size:42px;text-decoration:none;line-height:1.25;border-bottom:1px solid var(--line);padding:8px 0}
+.mobile-nav a em{color:var(--berry)}
+/* hero */
+.hero{position:relative;min-height:100svh;padding:120px 0 70px;display:flex;align-items:center;overflow:hidden}
+.hero::before{content:"";position:absolute;width:900px;height:900px;right:-260px;top:-240px;border-radius:50%;background:radial-gradient(circle,var(--blush) 0%,rgba(245,227,233,0) 65%);z-index:-1}
+.hero .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(30px,5vw,80px);align-items:center}
+.hero h1{font-size:clamp(48px,7.6vw,112px);margin:22px 0 26px}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln>span{display:inline-block;transform:translateY(105%);transition:transform 1.2s var(--ease)}
+.loaded .hero h1 .ln>span{transform:none}
+.hero h1 .ln:nth-child(2)>span{transition-delay:.12s}
+.hero h1 .ln:nth-child(3)>span{transition-delay:.24s}
+.hero .lead{margin-bottom:34px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero-meta{display:flex;gap:26px;margin-top:44px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.hero-meta span{display:flex;align-items:center;gap:8px}
+.hero-meta i{width:8px;height:8px;border-radius:50%;background:#3E9B6B;box-shadow:0 0 0 4px rgba(62,155,107,.15)}
+.hero-meta i.closed{background:var(--gold);box-shadow:0 0 0 4px rgba(176,138,78,.18)}
+.arch{position:relative;aspect-ratio:4/5.2;max-height:78svh;justify-self:end;width:100%}
+.arch-frame{position:absolute;inset:0;border-radius:999px 999px 28px 28px;overflow:hidden;box-shadow:0 40px 80px -40px rgba(42,18,37,.45);clip-path:inset(100% 0 0 0 round 999px 999px 28px 28px);transition:clip-path 1.5s var(--ease) .2s}
+.loaded .arch-frame{clip-path:inset(0 0 0 0 round 999px 999px 28px 28px)}
+.arch-frame img{width:100%;height:118%;object-fit:cover;object-position:50% 80%;transform:scale(1.08);transition:transform 2s var(--ease)}
+.loaded .arch-frame img{transform:scale(1)}
+.arch::after{content:"";position:absolute;inset:-14px;border:1px solid var(--gold-soft);border-radius:999px 999px 36px 36px;z-index:-1}
+.float{position:absolute;background:rgba(255,255,255,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.9);border-radius:18px;padding:14px 18px;box-shadow:0 24px 48px -24px rgba(42,18,37,.4);font-size:13.5px;line-height:1.35;opacity:0;transform:translateY(20px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.loaded .float{opacity:1;transform:none}
+.float b{display:block;font-family:var(--serif);font-size:26px;font-weight:450;letter-spacing:-.02em}
+.float .stars{color:var(--gold);letter-spacing:2px;font-size:13px}
+.f1{left:-12%;top:16%;transition-delay:.9s!important}
+.f2{right:-7%;top:46%;transition-delay:1.05s!important}
+.f3{left:-6%;bottom:8%;transition-delay:1.2s!important;display:flex;align-items:center;gap:12px}
+.f3 .seal{width:38px;height:38px;border-radius:50%;background:var(--blush);display:grid;place-items:center;color:var(--berry)}
+.f3 .seal svg{width:20px}
+.bf{position:absolute;pointer-events:none;z-index:3;width:46px;height:37px;color:var(--berry)}
+.bf svg{width:100%;height:100%;overflow:visible}
+.wing{transform-box:view-box;transform-origin:50% 50%;animation:flap .42s ease-in-out infinite alternate}
+@keyframes flap{to{transform:scaleX(.28)}}
+/* marquee */
+.marq{border-block:1px solid var(--line);padding:22px 0;overflow:hidden;background:var(--paper)}
+.marq-track{display:flex;width:max-content;animation:marq 38s linear infinite}
+.marq:hover .marq-track{animation-play-state:paused}
+.marq span{font-family:var(--serif);font-size:clamp(22px,2.6vw,34px);font-style:italic;font-weight:350;padding:0 28px;display:flex;align-items:center;gap:56px;white-space:nowrap}
+.marq span::after{content:"";width:9px;height:9px;transform:rotate(45deg);background:var(--gold)}
+@keyframes marq{to{transform:translateX(-50%)}}
+section{position:relative}
+.sec{padding:clamp(90px,12vw,160px) 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:clamp(40px,6vw,72px);flex-wrap:wrap}
+.sec-head h2{margin-top:18px;max-width:14ch}
+/* metamorfoz */
+.meta{height:300vh;background:var(--ink);color:var(--ivory)}
+.meta-sticky{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;place-items:center}
+.meta-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px;width:min(1240px,100%);padding:0 var(--pad)}
+.meta .eyebrow{color:var(--gold)}
+.meta h2{color:var(--ivory);margin:18px 0 28px;max-width:12ch}
+.meta h2 em{color:#E9A3C0}
+.stages{list-style:none;display:grid;gap:4px;max-width:470px}
+.stages li{padding:16px 0;border-bottom:1px solid rgba(251,247,241,.14);display:grid;grid-template-columns:52px 1fr;gap:4px 10px;opacity:.28;transition:opacity .6s var(--ease)}
+.stages li.on{opacity:1}
+.stages .n{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:20px;grid-row:span 2}
+.stages b{font-family:var(--serif);font-weight:400;font-size:clamp(22px,2.4vw,30px);line-height:1.15}
+.stages p{grid-column:2;font-size:15px;color:rgba(251,247,241,.7);max-height:0;overflow:hidden;transition:max-height .7s var(--ease)}
+.stages li.on p{max-height:120px}
+.meta-art{position:relative;display:grid;place-items:center;aspect-ratio:1}
+.meta-art svg{width:min(88%,520px);overflow:visible}
+.meta-art .ring{position:absolute;inset:6%;border:1px solid rgba(233,220,196,.18);border-radius:50%}
+.meta-art .ring:nth-child(2){inset:18%;border-style:dashed;animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.mw{transform-box:view-box;transform-origin:50% 50%;transition:transform .2s linear}
+.meta-art .cap{position:absolute;bottom:4%;font-family:var(--serif);font-style:italic;color:var(--gold);font-size:18px}
+/* program */
+.prog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:32px 30px 30px;min-height:290px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;transition:transform .6s var(--ease),box-shadow .6s var(--ease),border-color .4s;transform-style:preserve-3d;will-change:transform}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),rgba(163,40,95,.09),transparent 45%);opacity:0;transition:opacity .4s}
+.card:hover{box-shadow:0 30px 60px -34px rgba(42,18,37,.38);border-color:rgba(163,40,95,.25)}
+.card:hover::before{opacity:1}
+.card .num{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:18px}
+.card .ic{width:58px;height:58px;border-radius:50%;background:var(--blush);display:grid;place-items:center;color:var(--berry);margin:22px 0 26px;transition:transform .6s var(--ease)}
+.card:hover .ic{transform:rotate(-8deg) scale(1.08)}
+.card .ic svg{width:26px;height:26px}
+.card h3{font-size:clamp(24px,2.2vw,30px);margin-bottom:10px}
+.card p{color:var(--muted);font-size:15.5px}
+.card.dark{background:var(--plum);color:var(--ivory);border-color:transparent}
+.card.dark p{color:rgba(251,247,241,.75)}
+.card.dark .ic{background:rgba(255,255,255,.1);color:#F2B8CF}
+.src-note{margin-top:22px;font-size:13px;color:var(--muted)}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat{padding:38px 26px;border-right:1px solid var(--line)}
+.stat:last-child{border-right:0}
+.stat b{font-family:var(--serif);font-size:clamp(46px,5.5vw,76px);font-weight:350;letter-spacing:-.03em;line-height:1;display:block}
+.stat b sup{font-size:.4em;color:var(--berry);vertical-align:top;margin-left:4px}
+.stat span{display:block;margin-top:12px;color:var(--muted);font-size:14.5px}
+.stat small{display:block;font-size:11.5px;color:var(--muted);opacity:.75;margin-top:4px}
+/* gallery */
+.gal{display:flex;gap:12px;height:clamp(420px,62vh,620px)}
+.gal button{position:relative;flex:1;border-radius:var(--r);overflow:hidden;transition:flex 1s var(--ease);min-width:0;text-align:left}
+.gal button.act{flex:3.4}
+.gal img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.gal button:hover img{transform:scale(1.04)}
+.gal .lab{position:absolute;left:0;right:0;bottom:0;padding:70px 22px 20px;background:linear-gradient(transparent,rgba(42,18,37,.78));color:#fff;font-family:var(--serif);font-size:21px;line-height:1.2;opacity:0;transform:translateY(10px);transition:.6s var(--ease)}
+.gal .lab small{display:block;font-family:var(--sans);font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.8;margin-bottom:6px}
+.gal button.act .lab{opacity:1;transform:none}
+.gal .illu{background:var(--blush);display:grid;place-items:center}
+.gal .illu svg{width:70%;max-width:260px}
+.gal .illu .lab{color:var(--ink);background:none}
+dialog.lb{border:0;background:transparent;max-width:min(92vw,1100px);max-height:92svh;margin:auto;padding:0}
+dialog.lb::backdrop{background:rgba(26,10,22,.86);backdrop-filter:blur(6px)}
+dialog.lb img{max-height:84svh;width:auto;border-radius:18px;margin:auto}
+dialog.lb p{color:#fff;text-align:center;margin-top:12px;font-family:var(--serif);font-size:19px}
+dialog.lb .x{position:fixed;top:18px;right:18px;width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;font-size:26px;line-height:1}
+/* reviews */
+.rev{background:var(--paper);overflow:hidden}
+.rev-top{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:46px}
+.rating{display:flex;align-items:center;gap:18px}
+.rating b{font-family:var(--serif);font-size:64px;font-weight:350;line-height:1}
+.rating .stars{color:var(--gold);font-size:18px;letter-spacing:3px}
+.rating small{display:block;color:var(--muted);font-size:13.5px}
+.arrows{display:flex;gap:10px}
+.arrows button{width:56px;height:56px;border-radius:50%;border:1px solid var(--line);background:#fff;display:grid;place-items:center;transition:background .3s,color .3s,transform .4s var(--ease)}
+.arrows button:hover{background:var(--ink);color:#fff}
+.arrows button:disabled{opacity:.35;pointer-events:none}
+.arrows svg{width:20px;height:20px}
+.track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:6px var(--pad) 30px;margin:0 calc(var(--pad)*-1);cursor:grab;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+.track::-webkit-scrollbar{display:none}
+.track.drag{cursor:grabbing;scroll-snap-type:none}
+.track.drag *{user-select:none;pointer-events:none}
+.rcard{scroll-snap-align:start;flex:0 0 min(420px,84vw);background:#fff;border-radius:var(--r);padding:34px 32px 28px;border:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between;gap:26px;min-height:320px;transition:transform .5s var(--ease)}
+.rcard:hover{transform:translateY(-6px)}
+.rcard .q{font-family:var(--serif);font-size:64px;line-height:.5;color:var(--berry);height:26px}
+.rcard blockquote{font-family:var(--serif);font-size:clamp(20px,1.8vw,24px);line-height:1.35;font-weight:350}
+.rcard footer{display:flex;align-items:center;gap:14px;border-top:1px solid var(--line);padding-top:18px}
+.av{width:44px;height:44px;border-radius:50%;background:var(--plum);color:var(--ivory);display:grid;place-items:center;font-family:var(--serif);font-size:18px}
+.rcard footer b{display:block;font-weight:600;font-size:15px}
+.rcard footer small{color:var(--muted);font-size:13px}
+.rcard .stars{color:var(--gold);letter-spacing:2px;font-size:13px;margin-left:auto}
+.rev-foot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.dots{display:flex;gap:8px}
+.dots i{width:8px;height:8px;border-radius:9px;background:var(--line);transition:width .5s var(--ease),background .3s}
+.dots i.on{width:28px;background:var(--berry)}
+.glink{font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:8px;border-bottom:1px solid currentColor;padding-bottom:3px}
+.glink:hover{color:var(--berry)}
+/* form */
+.kayit .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,5vw,80px);align-items:start}
+.kayit-intro{position:sticky;top:120px}
+.kayit-intro h2{margin:18px 0 22px}
+.summary{margin-top:34px;border:1px solid var(--line);border-radius:var(--r);padding:24px 26px;background:#fff}
+.summary h4{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.summary dl{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;font-size:14.5px}
+.summary dt{color:var(--muted)}
+.summary dd{font-weight:500;text-align:right;transition:color .4s}
+.summary dd.new{color:var(--berry)}
+.fbox{background:var(--ink);color:var(--ivory);border-radius:30px;padding:clamp(26px,4vw,52px);position:relative;overflow:hidden;box-shadow:0 50px 90px -50px rgba(42,18,37,.7)}
+.fbox::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;right:-220px;top:-260px;background:radial-gradient(circle,rgba(163,40,95,.45),transparent 65%)}
+.fprog{position:relative;height:2px;background:rgba(251,247,241,.14);border-radius:2px;margin:8px 0 34px}
+.fprog .bar{position:absolute;left:0;top:0;bottom:0;background:linear-gradient(90deg,var(--gold),#E9A3C0);border-radius:2px;width:20%;transition:width .8s var(--ease)}
+.fprog .bfly{position:absolute;top:-17px;left:20%;width:34px;height:28px;margin-left:-17px;color:#E9A3C0;transition:left .8s var(--ease)}
+.fstep-label{display:flex;justify-content:space-between;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:rgba(251,247,241,.6);position:relative}
+fieldset{border:0;min-width:0}legend{padding:0;width:100%}
+.step{display:none;position:relative}
+.step.on{display:block;animation:stepIn .7s var(--ease)}
+.step.back{animation-name:stepBack}
+@keyframes stepIn{from{opacity:0;transform:translateX(28px)}to{opacity:1;transform:none}}
+@keyframes stepBack{from{opacity:0;transform:translateX(-28px)}to{opacity:1;transform:none}}
+.step h3{font-size:clamp(28px,3vw,40px);margin-bottom:8px;color:var(--ivory)}
+.step h3 em{color:#E9A3C0}
+.step .hint{color:rgba(251,247,241,.62);font-size:15px;margin-bottom:26px}
+.chips{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.chips.c3{grid-template-columns:repeat(3,1fr)}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;inset:0;pointer-events:none}
+.chip label{display:flex;flex-direction:column;gap:2px;padding:18px 18px;border:1px solid rgba(251,247,241,.18);border-radius:16px;cursor:pointer;transition:background .3s,border-color .3s,transform .4s var(--ease);min-height:64px;justify-content:center}
+.chip label b{font-family:var(--serif);font-weight:400;font-size:22px;line-height:1.1}
+.chip label small{font-size:12.5px;color:rgba(251,247,241,.6)}
+.chip label:hover{border-color:rgba(251,247,241,.45);transform:translateY(-2px)}
+.chip input:checked+label{background:var(--ivory);color:var(--ink);border-color:var(--ivory)}
+.chip input:checked+label small{color:var(--muted)}
+.chip input:focus-visible+label{outline:2px solid #E9A3C0;outline-offset:3px}
+.field{margin-bottom:18px;position:relative}
+.field label{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:rgba(251,247,241,.65);margin-bottom:8px}
+.field label i{text-transform:none;letter-spacing:0;font-style:normal;opacity:.7}
+.field input,.field textarea{width:100%;background:rgba(251,247,241,.06);border:1px solid rgba(251,247,241,.2);border-radius:14px;padding:16px 18px;color:var(--ivory);font:inherit;font-size:17px;transition:border-color .3s,background .3s}
+.field textarea{min-height:100px;resize:vertical}
+.field input::placeholder,.field textarea::placeholder{color:rgba(251,247,241,.35)}
+.field input:focus,.field textarea:focus{outline:0;border-color:#E9A3C0;background:rgba(251,247,241,.1)}
+.field.err input{border-color:#FF8FA8}
+.err-msg{display:none;color:#FFB3C4;font-size:13.5px;margin-top:8px}
+.field.err .err-msg,.err-msg.show{display:block}
+.sub{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:rgba(251,247,241,.6);margin:22px 0 10px}
+.days{display:flex;gap:10px;overflow-x:auto;padding-bottom:8px;scrollbar-width:thin;scroll-snap-type:x proximity}
+.days .chip{flex:0 0 92px;scroll-snap-align:start}
+.days .chip label{text-align:center;align-items:center;padding:14px 8px}
+.days .chip label b{font-size:30px}
+.fnav{display:flex;justify-content:space-between;align-items:center;margin-top:32px;gap:12px}
+.fnav .back{color:rgba(251,247,241,.7);font-weight:500;display:inline-flex;gap:8px;align-items:center;padding:12px 4px}
+.fnav .back:hover{color:#fff}
+.fnav .back[hidden]{visibility:hidden;display:inline-flex}
+.btn-ivory{background:var(--ivory);color:var(--ink)}
+.btn-ivory:hover{background:#fff}
+.recap{border:1px solid rgba(251,247,241,.16);border-radius:18px;padding:6px 20px;margin-bottom:20px}
+.recap div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid rgba(251,247,241,.1);font-size:15px}
+.recap div:last-child{border:0}
+.recap span{color:rgba(251,247,241,.6)}
+.recap b{font-weight:500;text-align:right}
+.kvkk{display:flex;gap:12px;align-items:flex-start;font-size:13.5px;color:rgba(251,247,241,.75);margin:18px 0 6px}
+.kvkk input{margin-top:3px;width:18px;height:18px;accent-color:#E9A3C0;flex:none}
+.send{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+.send .btn{justify-content:center}
+.btn-wa{background:#1F8F55;color:#fff}
+.btn-wa:hover{background:#18784A}
+.note-sm{font-size:12.5px;color:rgba(251,247,241,.55);margin-top:14px;line-height:1.5}
+.done{text-align:center;padding:30px 0 10px}
+.done svg{width:90px;margin:0 auto 18px;color:#E9A3C0}
+/* visit */
+.visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px)}
+.addr{font-family:var(--serif);font-size:clamp(24px,2.4vw,32px);line-height:1.3;margin:20px 0 28px;font-weight:350}
+.hours{list-style:none;border-top:1px solid var(--line);margin-bottom:30px}
+.hours li{display:flex;justify-content:space-between;padding:13px 4px;border-bottom:1px solid var(--line);font-size:15.5px}
+.hours li.today{color:var(--berry);font-weight:600}
+.hours li.today span::after{content:" · bugün";font-weight:400;font-size:13px}
+.hours .cl{color:var(--muted)}
+.vbtns{display:flex;flex-wrap:wrap;gap:10px}
+.mapbox{position:relative;border-radius:var(--r);overflow:hidden;min-height:440px;background:var(--paper);border:1px solid var(--line)}
+.mapbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map-ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;padding:30px;background-size:cover;background-position:center}
+.map-ph::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(251,247,241,.55),rgba(251,247,241,.9))}
+.map-ph>*{position:relative}
+.map-ph p{color:var(--muted);font-size:14px;max-width:34ch}
+.pin{width:64px;height:64px;border-radius:50%;background:var(--berry);color:#fff;display:grid;place-items:center;box-shadow:0 0 0 12px rgba(163,40,95,.14);animation:pulse 2.4s var(--ease) infinite}
+.pin svg{width:28px}
+@keyframes pulse{50%{box-shadow:0 0 0 22px rgba(163,40,95,.05)}}
+/* cta band */
+.band{background:var(--plum);color:var(--ivory);border-radius:34px;padding:clamp(40px,6vw,80px);display:grid;grid-template-columns:1.4fr auto;gap:30px;align-items:center;position:relative;overflow:hidden}
+.band h2{color:var(--ivory);font-size:clamp(34px,4.6vw,62px)}
+.band h2 em{color:#F2B8CF}
+.band .bf{position:absolute;opacity:.85}
+/* footer */
+.ftr{padding:80px 0 120px;border-top:1px solid var(--line);margin-top:clamp(80px,10vw,140px)}
+.ftr .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+.ftr h5{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+.ftr ul{list-style:none;display:grid;gap:8px;font-size:15px}
+.ftr a{text-decoration:none}
+.ftr a:hover{color:var(--berry)}
+.ftr .slogan{font-family:var(--serif);font-size:22px;font-style:italic;margin:16px 0;max-width:24ch;color:var(--plum)}
+.legal{grid-column:1/-1;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:28px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted)}
+.legal a{text-decoration:underline;text-underline-offset:3px}
+/* dock */
+.dock{position:fixed;right:20px;bottom:22px;z-index:50;display:flex;flex-direction:column;gap:10px;transform:translateY(140%);transition:transform .7s var(--ease)}
+.dock.show{transform:none}
+.dock a{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:#fff;border:1px solid var(--line);box-shadow:0 14px 28px -14px rgba(42,18,37,.45);transition:transform .4s var(--ease);position:relative}
+.dock a:hover{transform:scale(1.08)}
+.dock a svg{width:22px;height:22px}
+.dock a.wa{background:#1F8F55;color:#fff;border-color:transparent}
+.dock a .tip{position:absolute;right:62px;background:var(--ink);color:#fff;font-size:12.5px;padding:6px 10px;border-radius:8px;white-space:nowrap;opacity:0;transform:translateX(6px);transition:.3s;pointer-events:none}
+.dock a:hover .tip{opacity:1;transform:none}
+.mbar{display:none}
+/* cursor */
+.cur{position:fixed;left:0;top:0;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;border:1px solid var(--berry);pointer-events:none;z-index:95;transition:width .35s var(--ease),height .35s var(--ease),margin .35s var(--ease),background .35s,opacity .3s;opacity:0}
+.cur.big{width:74px;height:74px;margin:-37px 0 0 -37px;background:rgba(163,40,95,.08)}
+/* reveal */
+.rv{opacity:0;transform:translateY(34px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}
+/* responsive */
+@media (max-width:1020px){
+  .hero .wrap,.kayit .wrap,.visit .wrap,.meta-grid{grid-template-columns:1fr}
+  .arch{max-width:520px;justify-self:center;margin-top:20px}
+  .prog-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .stat:nth-child(2){border-right:0}
+  .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .kayit-intro{position:static}
+  .meta-art{max-width:300px;margin:0 auto;order:-1}
+  .meta h2{margin:12px 0 16px}
+  .stages li{padding:10px 0}
+  .ftr .wrap{grid-template-columns:1fr 1fr}
+  .ftr .wrap>div:first-child{grid-column:1/-1}
+  .band{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  body{font-size:16px}
+  .nav,.hdr .btn{display:none}
+  .menu-btn{display:inline-flex}
+  .hero{padding-top:104px}
+  .f1{left:-2%;top:8%}.f2{right:-2%}.f3{left:-2%}
+  .float{padding:11px 14px;font-size:12.5px}
+  .float b{font-size:21px}
+  .prog-grid{grid-template-columns:1fr}
+  .card{min-height:0}
+  .gal{flex-direction:column;height:auto}
+  .gal button{flex:none!important;height:110px;transition:height .9s var(--ease)}
+  .gal button.act{height:380px}
+  .chips.c3{grid-template-columns:1fr 1fr}
+  .send{grid-template-columns:1fr}
+  .dock{display:none}
+  .mbar{display:grid;grid-template-columns:repeat(4,1fr) 1.6fr;gap:6px;position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:50;background:rgba(42,18,37,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-radius:20px;padding:7px;transform:translateY(160%);transition:transform .6s var(--ease)}
+  .mbar.show{transform:none}
+  .mbar a{display:grid;place-items:center;height:48px;border-radius:14px;color:var(--ivory);text-decoration:none}
+  .mbar a svg{width:21px;height:21px}
+  .mbar a.go{background:var(--ivory);color:var(--ink);font-weight:600;font-size:14.5px}
+  .mbar a.wa{color:#6FE0A3}
+  .ftr{padding-bottom:130px}
+  .ftr .wrap{grid-template-columns:1fr}
+  .meta{height:260vh}
+  .meta-art{max-width:230px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rv{opacity:1;transform:none}
+  .hero h1 .ln>span,.arch-frame,.arch-frame img,.float{transform:none!important;opacity:1!important;clip-path:none!important}
+  .meta{height:auto}
+  .meta-sticky{position:relative;height:auto;padding:110px 0}
+  .stages li{opacity:1}.stages li p{max-height:none}
+  .cur,.bf.drift{display:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#icerik">İçeriğe geç</a>
+<div class="progress" aria-hidden="true"></div>
+<div class="cur" aria-hidden="true"></div>
+
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a href="#" class="logo" aria-label="Buse Kreş Anaokulu — ana sayfa">
+      <span data-bf="logo" aria-hidden="true"></span>
+      <span><b>Buse</b><small>Kreş · Anaokulu</small></span>
+    </a>
+    <nav class="nav" aria-label="Ana menü">
+      <a href="#yaklasim">Yaklaşım</a>
+      <a href="#program">Program</a>
+      <a href="#galeri">Okulumuz</a>
+      <a href="#yorumlar">Veliler</a>
+      <a href="#ziyaret">Ziyaret</a>
+    </nav>
+    <a href="#on-kayit" class="btn btn-dark mag">Ön Kayıt <span class="arr">→</span></a>
+    <button class="menu-btn" aria-label="Menüyü aç" aria-expanded="false" aria-controls="mnav"><span></span></button>
+  </div>
+</header>
+<nav class="mobile-nav" id="mnav" aria-label="Mobil menü">
+  <a href="#yaklasim">Yaklaşım</a>
+  <a href="#program">Program</a>
+  <a href="#galeri">Okulumuz</a>
+  <a href="#yorumlar">Veliler</a>
+  <a href="#ziyaret">Ziyaret</a>
+  <a href="#on-kayit"><em>Ön Kayıt →</em></a>
+</nav>
+
+<main id="icerik">
+<section class="hero" id="ust">
+  <div class="bf drift" data-bf="1" style="left:6%;top:22%"></div>
+  <div class="bf drift" data-bf="2" style="left:46%;top:70%;width:30px;height:24px;color:var(--gold)"></div>
+  <div class="bf drift" data-bf="3" style="left:40%;top:18%;width:24px;height:20px;color:var(--plum)"></div>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Etlik · Keçiören · 2–6 yaş</span>
+      <h1><span class="ln"><span>Küçük kanatlar</span></span><span class="ln"><span><em>sevgiyle</em> ve</span></span><span class="ln"><span>güvenle açılır.</span></span></h1>
+      <p class="lead">Buse Kreş Anaokulu; çift dilli eğitim, Orman Okulu, STEM ve robotik kodlamayı sıcak bir aile ortamında buluşturan okul öncesi eğitim kurumu. Geleceğin bireylerini sevgi ve güvenle yetiştiriyoruz.</p>
+      <div class="hero-cta">
+        <a href="#on-kayit" class="btn btn-berry mag">Ön kayıt & tanışma ziyareti <span class="arr">→</span></a>
+        <a href="tel:+903123272734" class="btn btn-line mag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>(0312) 327 27 34</a>
+      </div>
+      <div class="hero-meta">
+        <span><i id="openDot"></i><span id="openTxt">Hafta içi 08:00–18:00</span></span>
+        <span>Kardeşler Mah., Etlik</span>
+      </div>
+    </div>
+    <div class="arch" id="arch">
+      <div class="arch-frame"><img src="img/cephe-dikey.webp" alt="Buse Kreş Anaokulu binası ve bahçe girişi, Etlik" width="800" height="1778" fetchpriority="high"></div>
+      <div class="float f1" data-depth="18"><span class="stars">★★★★★</span><b>4,3</b>45 Google yorumu</div>
+      <div class="float f2" data-depth="-14"><b>2–6</b>yaş · kreş & anaokulu</div>
+      <div class="float f3" data-depth="10"><span class="seal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span><span>Aile ve Sosyal Hizmetler<br>Bakanlığı lisanslı</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="marq" aria-hidden="true">
+  <div class="marq-track">
+    <span>Çift dilli eğitim</span><span>Orman Okulu</span><span>STEM</span><span>Robotik kodlama</span><span>Değerler eğitimi</span><span>Sevgi ve şefkat</span>
+    <span>Çift dilli eğitim</span><span>Orman Okulu</span><span>STEM</span><span>Robotik kodlama</span><span>Değerler eğitimi</span><span>Sevgi ve şefkat</span>
+  </div>
+</div>
+
+<section class="meta" id="yaklasim" aria-label="Yaklaşımımız">
+  <div class="meta-sticky">
+    <div class="meta-grid">
+      <div>
+        <span class="eyebrow">Yaklaşımımız</span>
+        <h2>Her çocuk kendi <em>kanatlarını</em> bulur.</h2>
+        <ol class="stages" id="stages">
+          <li class="on"><span class="n">i.</span><b>Güven</b><p>Kapıdan sevgiyle karşılanan, kendini evinde hisseden bir çocuk öğrenmeye hazırdır.</p></li>
+          <li><span class="n">ii.</span><b>Merak</b><p>Doğada gözlemleyerek, araştırarak, deneyimleyerek keşfetmek.</p></li>
+          <li><span class="n">iii.</span><b>Beceri</b><p>İki dil, bilim ve kodlamayla düşünmeyi oyunun içinde büyütmek.</p></li>
+          <li><span class="n">iv.</span><b>Kanatlanma</b><p>Akademik ve sosyal-duygusal yönden bütüncül gelişen, özgüvenli bireyler.</p></li>
+        </ol>
+      </div>
+      <div class="meta-art" aria-hidden="true">
+        <span class="ring"></span><span class="ring"></span>
+        <svg viewBox="-60 -50 120 100" id="metaBf">
+          <defs>
+            <linearGradient id="gw" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E9A3C0"/><stop offset="1" stop-color="#A3285F"/></linearGradient>
+            <linearGradient id="gw2" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9A3C0"/><stop offset="1" stop-color="#A3285F"/></linearGradient>
+          </defs>
+          <g class="mw" id="mwL">
+            <path d="M-2 -4C-14 -34-44-40-46-20C-48-4-26 4-2 0Z" fill="url(#gw)"/>
+            <path d="M-2 2C-22 6-38 20-30 32C-22 42-8 26-2 6Z" fill="url(#gw)" opacity=".85"/>
+            <path d="M-8 -6C-16 -24-34-30-37-20C-39-10-24-4-8 -6Z" fill="none" stroke="#E9DCC4" stroke-width=".6" opacity=".8"/>
+            <circle cx="-34" cy="-20" r="3" fill="#E9DCC4"/><circle cx="-22" cy="22" r="2" fill="#E9DCC4"/>
+          </g>
+          <g class="mw" id="mwR">
+            <path d="M2 -4C14 -34 44-40 46-20C48-4 26 4 2 0Z" fill="url(#gw2)"/>
+            <path d="M2 2C22 6 38 20 30 32C22 42 8 26 2 6Z" fill="url(#gw2)" opacity=".85"/>
+            <path d="M8 -6C16 -24 34-30 37-20C39-10 24-4 8 -6Z" fill="none" stroke="#E9DCC4" stroke-width=".6" opacity=".8"/>
+            <circle cx="34" cy="-20" r="3" fill="#E9DCC4"/><circle cx="22" cy="22" r="2" fill="#E9DCC4"/>
+          </g>
+          <ellipse rx="2.8" ry="17" cy="2" fill="#FBF7F1"/>
+          <path d="M-1 -13C-4 -24-9-28-13-30M1 -13C4 -24 9-28 13-30" stroke="#FBF7F1" stroke-width="1" fill="none" stroke-linecap="round"/>
+        </svg>
+        <span class="cap" id="metaCap">güven</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="program">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow rv">Eğitim programı</span><h2 class="rv d1">Oyunla başlayan, <em>bütüncül</em> bir gelişim.</h2></div>
+      <p class="lead rv d2">Buse Çocuk Akademisi çatısı altında 2–6 yaş için altı temel taşı olan bir eğitim modeli.</p>
+    </div>
+    <div class="prog-grid">
+      <article class="card tilt rv"><span class="num">01</span><div><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Lisanslı ve denetimli</h3><p>Aile ve Sosyal Hizmetler Bakanlığı lisanslı ve denetimli eğitim.</p></div></article>
+      <article class="card tilt rv d1"><span class="num">02</span><div><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h9v7H8l-4 3z"/><path d="M13 9h7v7l-3-2h-4"/></svg></div><h3>Çift dilli eğitim</h3><p>İngilizce ve Türkçe; iki dil, günün doğal akışı içinde.</p></div></article>
+      <article class="card tilt dark rv d2"><span class="num">03</span><div><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l5 7h-3l4 6H6l4-6H7z"/><path d="M12 16v5"/></svg></div><h3>Orman Okulu</h3><p>Açık hava ve tabiat temelli öğrenme: doğayı gözlemleyerek, araştırarak ve deneyimleyerek.</p></div></article>
+      <article class="card tilt rv"><span class="num">04</span><div><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/><path d="M7.5 14h9"/></svg></div><h3>STEM</h3><p>Bilim, teknoloji, mühendislik ve matematikle erken yaşta tanışma.</p></div></article>
+      <article class="card tilt rv d1"><span class="num">05</span><div><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 8V4M9 13h.01M15 13h.01M10 16h4"/></svg></div><h3>Robotik kodlama</h3><p>Algoritmik düşünme ve problem çözme becerileri, oyunun içinde.</p></div></article>
+      <article class="card tilt rv d2"><span class="num">06</span><div><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></div><h3>Bütüncül gelişim</h3><p>Akademik ve sosyal-duygusal gelişim odaklı bütüncül eğitim modeli.</p></div></article>
+    </div>
+    <p class="src-note rv">Program başlıkları okulun Instagram paylaşımlarından alınmıştır (@busekresanaokulu).</p>
+  </div>
+</section>
+
+<section aria-label="Rakamlarla Buse">
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat rv"><b><span class="cnt" data-to="4.3" data-dec="1">0</span><sup>★</sup></b><span>Google puanı</span><small>2026-12-18 itibarıyla</small></div>
+      <div class="stat rv d1"><b><span class="cnt" data-to="45">0</span></b><span>Google yorumu</span><small>herkese açık profil</small></div>
+      <div class="stat rv d2"><b>2–6</b><span>yaş aralığı</span><small>kreş ve anaokulu</small></div>
+      <div class="stat rv d3"><b><span class="cnt" data-to="7570" data-sep="1">0</span></b><span>Instagram takipçisi</span><small>@busekresanaokulu</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="galeri">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow rv">Okulumuz</span><h2 class="rv d1">Etlik'te, yeşilin <em>içinde</em> bir yuva.</h2></div>
+      <p class="lead rv d2">Fotoğraflara dokunun; büyütmek için bir kez daha dokunun.</p>
+    </div>
+    <div class="gal rv" id="gal">
+      <button class="act" data-full="img/cephe-genis.webp"><img src="img/cephe-genis.webp" alt="Buse Kreş Anaokulu bina cephesi ve bahçe çiti" loading="lazy" width="1600" height="720"><span class="lab"><small>Bina</small>Ağaçlarla çevrili okul binamız</span></button>
+      <button data-full="img/el-isi.webp"><img src="img/el-isi.webp" alt="Altın yaldızlı, kurdeleli el yapımı yıllık takvimler" loading="lazy" width="900" height="1200"><span class="lab"><small>Atölye</small>El emeği yeni yıl takvimleri</span></button>
+      <button data-full="img/yol.webp"><img src="img/yol.webp" alt="Okula giden yol ve uzaktan görünen Buse Kreş Anaokulu tabelası" loading="lazy" width="800" height="1422"><span class="lab"><small>Varış</small>Tabelamız yoldan görünür</span></button>
+      <button data-full="img/cephe-dikey.webp"><img src="img/cephe-dikey.webp" alt="Bahçe girişi ve kurum tabelası" loading="lazy" width="800" height="1778" style="object-position:50% 78%"><span class="lab"><small>Giriş</small>Güvenli bahçe girişi</span></button>
+      <button class="illu" data-illu="1" aria-label="Orman Okulu illüstrasyonu"><svg viewBox="0 0 200 200" fill="none" aria-hidden="true"><circle cx="100" cy="100" r="86" fill="#FBF7F1"/><path d="M60 150 L80 95 L100 150Z" fill="#5B1A43" opacity=".85"/><path d="M95 150 L120 70 L145 150Z" fill="#A3285F" opacity=".8"/><path d="M40 150h120" stroke="#B08A4E" stroke-width="2"/><circle cx="140" cy="58" r="10" fill="#E9DCC4"/><g transform="translate(70 60) scale(.35)" fill="#B08A4E"><path d="M-2 -4C-14 -34-44-40-46-20C-48-4-26 4-2 0ZM-2 2C-22 6-38 20-30 32C-22 42-8 26-2 6ZM2 -4C14 -34 44-40 46-20C48-4 26 4 2 0ZM2 2C22 6 38 20 30 32C22 42 8 26 2 6Z"/></g></svg><span class="lab"><small>Orman Okulu</small>Doğada öğrenme deneyimi</span></button>
+    </div>
+  </div>
+</section>
+<dialog class="lb" id="lb"><button class="x" aria-label="Kapat">×</button><img alt=""><p></p></dialog>
+
+<section class="sec rev" id="yorumlar">
+  <div class="wrap">
+    <div class="rev-top">
+      <div><span class="eyebrow rv">Veliler anlatıyor</span><h2 class="rv d1" style="margin-top:18px">Kapıdan <em>mutlulukla</em>.</h2></div>
+      <div class="rating rv d2"><b>4,3</b><div><span class="stars">★★★★★</span><small>Google'da 45 yorum</small></div></div>
+    </div>
+    <div class="track" id="track" tabindex="0" aria-label="Google yorumları, yatay kaydırılabilir">
+      <article class="rcard"><span class="q">“</span><blockquote>“Buse Kreş ve Anaokulu en seçkin ve nezih bir kurum.”</blockquote><footer><span class="av">E</span><span><b>Emine Söğüt</b><small>Google · 2 yıl önce</small></span><span class="stars" aria-label="5 yıldız">★★★★★</span></footer></article>
+      <article class="rcard"><span class="q">“</span><blockquote>“…her zaman sevgiyle karşılandığımız ve bir an olsun endişe duymadığımız eşsiz bir kurum.”</blockquote><footer><span class="av">G</span><span><b>Gizem Tatar</b><small>Google · 2 yıl önce</small></span><span class="stars" aria-label="5 yıldız">★★★★★</span></footer></article>
+      <article class="rcard"><span class="q">“</span><blockquote>“Bizi kapıdan mutlulukla karşılayan Merve hanıma, varlığıyla huzur veren Sema müdürümüze…”</blockquote><footer><span class="av">G</span><span><b>Gizem Tatar</b><small>Google · 2 yıl önce</small></span><span class="stars" aria-label="5 yıldız">★★★★★</span></footer></article>
+      <article class="rcard"><span class="q">“</span><blockquote>“Çok sıcak ve nezih bir ortamın var olduğunu gördüm.”</blockquote><footer><span class="av">S</span><span><b>Sinem Ö.</b><small>Google · 4 yıl önce</small></span><span class="stars" aria-label="5 yıldız">★★★★★</span></footer></article>
+      <article class="rcard"><span class="q">“</span><blockquote>“Şimdi ikiz oğlum var 4 yaşında onlarıda Buse kreşe yazdırdım.”</blockquote><footer><span class="av">Ç</span><span><b>Çakır</b><small>Google · 5 yıl önce</small></span><span class="stars" aria-label="5 yıldız">★★★★★</span></footer></article>
+      <article class="rcard"><span class="q">“</span><blockquote>“Helal ve doğal gıda öncelikleri takdire şayan sevgi ve şefkat esaslı…”</blockquote><footer><span class="av">R</span><span><b>Ravza G.</b><small>Google · 5 yıl önce</small></span><span class="stars" aria-label="5 yıldız">★★★★★</span></footer></article>
+    </div>
+    <div class="rev-foot">
+      <div class="dots" id="dots" aria-hidden="true"></div>
+      <div class="arrows"><button id="prev" aria-label="Önceki yorum"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg></button><button id="next" aria-label="Sonraki yorum"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 5l7 7-7 7"/></svg></button></div>
+      <a class="glink" href="https://search.google.com/local/reviews?placeid=ChIJZxsKMtdN0xQRIn4-nwhUpzM" target="_blank" rel="noopener">Tüm yorumları Google'da okuyun ↗</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec kayit" id="on-kayit">
+  <div class="wrap">
+    <div class="kayit-intro">
+      <span class="eyebrow rv">Ön kayıt</span>
+      <h2 class="rv d1">Tanışmak için <em>bir kahve</em> kadar zaman.</h2>
+      <p class="lead rv d2">Birkaç kısa soruyu yanıtlayın; tanışma ziyaretinizi birlikte planlayalım. Sonunda bilgileriniz hazır bir mesaj olarak WhatsApp veya SMS'inizde açılır.</p>
+      <div class="summary rv d3" aria-live="polite">
+        <h4>Başvuru özeti</h4>
+        <dl>
+          <dt>Yaş grubu</dt><dd id="s-yas">—</dd>
+          <dt>Başlangıç</dt><dd id="s-donem">—</dd>
+          <dt>Veli</dt><dd id="s-veli">—</dd>
+          <dt>Ziyaret</dt><dd id="s-gun">—</dd>
+        </dl>
+      </div>
+    </div>
+
+    <form class="fbox rv" id="form" novalidate>
+      <div class="fstep-label"><span id="stepName">Yaş grubu</span><span><span id="stepNo">1</span> / 5</span></div>
+      <div class="fprog" aria-hidden="true"><span class="bar" id="bar"></span><span class="bfly" id="pbf" data-bf="p"></span></div>
+
+      <fieldset class="step on" data-name="Yaş grubu">
+        <legend><h3>Çocuğunuz <em>kaç yaşında?</em></h3></legend>
+        <p class="hint">Uygun sınıfı birlikte belirleyelim.</p>
+        <div class="chips">
+          <div class="chip"><input type="radio" name="yas" id="y2" value="2 yaş"><label for="y2"><b>2 yaş</b><small>Kreş</small></label></div>
+          <div class="chip"><input type="radio" name="yas" id="y3" value="3 yaş"><label for="y3"><b>3 yaş</b><small>Kreş</small></label></div>
+          <div class="chip"><input type="radio" name="yas" id="y4" value="4 yaş"><label for="y4"><b>4 yaş</b><small>Anaokulu</small></label></div>
+          <div class="chip"><input type="radio" name="yas" id="y5" value="5–6 yaş"><label for="y5"><b>5–6 yaş</b><small>Anaokulu</small></label></div>
+        </div>
+        <p class="err-msg" data-err="yas">Lütfen bir yaş grubu seçin.</p>
+      </fieldset>
+
+      <fieldset class="step" data-name="Başlangıç dönemi">
+        <legend><h3>Ne zaman <em>başlamak</em> istersiniz?</h3></legend>
+        <p class="hint">Kontenjan durumunu okul size iletecektir.</p>
+        <div class="chips">
+          <div class="chip"><input type="radio" name="donem" id="d1" value="Hemen"><label for="d1"><b>Hemen</b><small>En kısa sürede</small></label></div>
+          <div class="chip"><input type="radio" name="donem" id="d2" value="Şubat 2027 (2. dönem)"><label for="d2"><b>Şubat 2027</b><small>2. dönem</small></label></div>
+          <div class="chip"><input type="radio" name="donem" id="d3" value="Eylül 2027 (2027–2028)"><label for="d3"><b>Eylül 2027</b><small>2027–2028 eğitim yılı</small></label></div>
+          <div class="chip"><input type="radio" name="donem" id="d4" value="Henüz karar vermedim"><label for="d4"><b>Kararsızım</b><small>Önce bilgi almak istiyorum</small></label></div>
+        </div>
+        <p class="err-msg" data-err="donem">Lütfen bir dönem seçin.</p>
+      </fieldset>
+
+      <fieldset class="step" data-name="İletişim">
+        <legend><h3>Sizi <em>tanıyalım.</em></h3></legend>
+        <p class="hint">Okul sizi bu numaradan arayacak.</p>
+        <div class="field"><label for="veli">Veli adı soyadı</label><input id="veli" name="veli" autocomplete="name" placeholder="Adınız Soyadınız"><p class="err-msg">Lütfen adınızı yazın.</p></div>
+        <div class="field"><label for="tel">Telefon</label><input id="tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="05xx xxx xx xx"><p class="err-msg">Lütfen geçerli bir telefon numarası yazın.</p></div>
+        <div class="field"><label for="cocuk">Çocuğun adı <i>(isteğe bağlı)</i></label><input id="cocuk" name="cocuk" autocomplete="off" placeholder="İsterseniz boş bırakabilirsiniz"></div>
+      </fieldset>
+
+      <fieldset class="step" data-name="Tanışma ziyareti">
+        <legend><h3>Tanışma <em>ziyareti</em> için bir gün.</h3></legend>
+        <p class="hint">Hafta içi 08:00–18:00. Okul, uygun saati teyit etmek için sizi arayacak.</p>
+        <div class="days" id="days" role="radiogroup" aria-label="Ziyaret günü"></div>
+        <p class="err-msg" data-err="gun">Lütfen bir gün seçin.</p>
+        <p class="sub">Tercih ettiğiniz zaman</p>
+        <div class="chips c3">
+          <div class="chip"><input type="radio" name="saat" id="t1" value="Sabah"><label for="t1"><b>Sabah</b><small>09:00–12:00</small></label></div>
+          <div class="chip"><input type="radio" name="saat" id="t2" value="Öğleden sonra"><label for="t2"><b>Öğle sonrası</b><small>13:00–17:00</small></label></div>
+          <div class="chip"><input type="radio" name="saat" id="t3" value="Fark etmez"><label for="t3"><b>Fark etmez</b><small>Okul önersin</small></label></div>
+        </div>
+        <div class="field" style="margin-top:22px"><label for="not">Not <i>(isteğe bağlı)</i></label><textarea id="not" name="not" placeholder="Sormak istedikleriniz, özel durumlar…"></textarea></div>
+      </fieldset>
+
+      <fieldset class="step" data-name="Gönder">
+        <legend><h3>Her şey <em>hazır.</em></h3></legend>
+        <p class="hint">Bilgilerinizi kontrol edin ve mesajı gönderin.</p>
+        <div class="recap" id="recap"></div>
+        <label class="kvkk"><input type="checkbox" id="kvkk"><span>Bu form hiçbir bilgiyi saklamaz veya bir sunucuya göndermez. Bilgileriniz yalnızca sizin göndereceğiniz WhatsApp/SMS mesajıyla Buse Kreş Anaokulu'na iletilir ve ön kayıt görüşmesi amacıyla kullanılır (6698 sayılı KVKK). Okudum, onaylıyorum.</span></label>
+        <p class="err-msg" data-err="kvkk">Devam etmek için KVKK onayını işaretleyin.</p>
+        <div class="send">
+          <button type="button" class="btn btn-wa" data-send="wa"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3z"/></svg>WhatsApp ile gönder</button>
+          <button type="button" class="btn btn-ivory" data-send="sms"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h16v11H9l-5 4z"/></svg>SMS ile gönder</button>
+        </div>
+        <p class="note-sm">Mesajlar okulun Instagram profilinde yayımlanan cep hattına (0531 523 99 66) hazırlanır. Dilerseniz doğrudan arayabilirsiniz: <a href="tel:+903123272734">(0312) 327 27 34</a>.</p>
+      </fieldset>
+
+      <div class="step" data-name="Teşekkürler" id="done">
+        <div class="done"><span data-bf="done"></span><h3>Mesajınız <em>hazırlandı.</em></h3><p class="hint" style="margin-top:10px">Uygulamanızda açılan mesajı göndermeyi unutmayın. Okul sizi en kısa sürede arayacaktır.</p><button type="button" class="btn btn-ivory" id="restart">Yeni başvuru</button></div>
+      </div>
+
+      <div class="fnav" id="fnav">
+        <button type="button" class="back" id="back" hidden>← Geri</button>
+        <button type="button" class="btn btn-ivory mag" id="next1">Devam <span class="arr">→</span></button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="sec visit" id="ziyaret" style="padding-top:0">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow rv">Ziyaret</span>
+      <h2 class="rv d1" style="margin-top:18px">Kapımız <em>açık.</em></h2>
+      <p class="addr rv d2">Kardeşler Mah., Şehit Mehmet Uygun Sok. No:51, Etlik, 06560 Keçiören / Ankara</p>
+      <ul class="hours rv d2" id="hours">
+        <li data-d="1"><span>Pazartesi</span><b>08:00–18:00</b></li>
+        <li data-d="2"><span>Salı</span><b>08:00–18:00</b></li>
+        <li data-d="3"><span>Çarşamba</span><b>08:00–18:00</b></li>
+        <li data-d="4"><span>Perşembe</span><b>08:00–18:00</b></li>
+        <li data-d="5"><span>Cuma</span><b>08:00–18:00</b></li>
+        <li data-d="6" class="cl"><span>Cumartesi</span><b>Kapalı</b></li>
+        <li data-d="0" class="cl"><span>Pazar</span><b>Kapalı</b></li>
+      </ul>
+      <div class="vbtns rv d3">
+        <a class="btn btn-dark mag" href="https://www.google.com/maps/dir/?api=1&amp;destination=39.978364,32.811507&amp;destination_place_id=ChIJZxsKMtdN0xQRIn4-nwhUpzM" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Yol tarifi</a>
+        <a class="btn btn-line mag" href="tel:+903123272734"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Ara</a>
+        <a class="btn btn-line mag" href="https://wa.me/905315239966" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>WhatsApp</a>
+        <a class="btn btn-line mag" href="https://www.instagram.com/busekresanaokulu/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>Instagram</a>
+      </div>
+    </div>
+    <div class="mapbox rv d2" id="mapbox">
+      <div class="map-ph" style="background-image:url(img/cephe-genis.webp)">
+        <span class="pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+        <button class="btn btn-dark" id="loadMap">Haritayı göster</button>
+        <p>Harita, tıkladığınızda Google Haritalar'dan yüklenir.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section aria-label="Ön kayıt çağrısı">
+  <div class="wrap">
+    <div class="band rv">
+      <div class="bf" data-bf="b1" style="right:30%;top:16%;width:34px;height:28px;color:#F2B8CF"></div>
+      <h2>Yeni dönem kayıtları <em>başladı.</em></h2>
+      <a href="#on-kayit" class="btn btn-ivory mag">Ön kayıt formu <span class="arr">→</span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div>
+      <a href="#" class="logo" aria-label="Buse Kreş Anaokulu"><span data-bf="logo2" aria-hidden="true"></span><span><b>Buse</b><small>Kreş · Anaokulu</small></span></a>
+      <p class="slogan">Geleceğin bireylerini sevgi ve güvenle yetiştiriyoruz.</p>
+    </div>
+    <div>
+      <h5>İletişim</h5>
+      <ul>
+        <li><a href="tel:+903123272734">(0312) 327 27 34</a></li>
+        <li><a href="tel:+905315239966">0531 523 99 66</a></li>
+        <li><a href="https://www.instagram.com/busekresanaokulu/" target="_blank" rel="noopener">@busekresanaokulu</a></li>
+        <li><a href="https://maps.app.goo.gl/q2yeCZBoogfDon6E9" target="_blank" rel="noopener">Google Haritalar</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Adres</h5>
+      <ul><li>Kardeşler Mah., Şehit Mehmet Uygun Sok. No:51</li><li>Etlik, 06560 Keçiören / Ankara</li><li>Hafta içi 08:00–18:00</li></ul>
+    </div>
+    <div class="legal">
+      <span>© 2026 Buse Kreş Anaokulu</span>
+      <span>Tasarım: <a href="https://www.ipekyolumedia.com" target="_blank" rel="noopener">İpekyolu Media</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="dock" id="dock" aria-label="Hızlı iletişim">
+  <a class="wa" href="https://wa.me/905315239966" target="_blank" rel="noopener" aria-label="WhatsApp"><span class="tip">WhatsApp</span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg></a>
+  <a href="https://www.instagram.com/busekresanaokulu/" target="_blank" rel="noopener" aria-label="Instagram"><span class="tip">Instagram</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
+  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=39.978364,32.811507&amp;destination_place_id=ChIJZxsKMtdN0xQRIn4-nwhUpzM" target="_blank" rel="noopener" aria-label="Yol tarifi"><span class="tip">Yol tarifi</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></a>
+  <a href="tel:+903123272734" aria-label="Telefon"><span class="tip">(0312) 327 27 34</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a>
+</div>
+<nav class="mbar" id="mbar" aria-label="Hızlı iletişim">
+  <a href="tel:+903123272734" aria-label="Ara"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a>
+  <a class="wa" href="https://wa.me/905315239966" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg></a>
+  <a href="https://www.instagram.com/busekresanaokulu/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
+  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=39.978364,32.811507&amp;destination_place_id=ChIJZxsKMtdN0xQRIn4-nwhUpzM" target="_blank" rel="noopener" aria-label="Yol tarifi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></a>
+  <a class="go" href="#on-kayit">Ön Kayıt</a>
+</nav>
+
+<script>
+(()=>{
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const FINE = matchMedia('(pointer: fine)').matches;
+const $=(s,c=document)=>c.querySelector(s), $$=(s,c=document)=>[...c.querySelectorAll(s)];
+const WA='905315239966';
+
+/* kelebek */
+const BF = (flap=true)=>`<svg viewBox="-50 -40 100 80" aria-hidden="true"><g class="${flap?'wing':''}"><path fill="currentColor" d="M-2 -4C-14 -34-44-40-46-20C-48-4-26 4-2 0Z"/><path fill="currentColor" opacity=".7" d="M-2 2C-22 6-38 20-30 32C-22 42-8 26-2 6Z"/></g><g class="${flap?'wing':''}" style="animation-delay:0s"><path fill="currentColor" d="M2 -4C14 -34 44-40 46-20C48-4 26 4 2 0Z"/><path fill="currentColor" opacity=".7" d="M2 2C22 6 38 20 30 32C22 42 8 26 2 6Z"/></g><ellipse rx="3" ry="15" cy="2" fill="#2A1225"/></svg>`;
+$$('[data-bf]').forEach(el=>{const k=el.dataset.bf; const still=k.startsWith('logo'); el.innerHTML=BF(!still); if(still){el.style.cssText+='display:block;width:40px;height:32px;color:var(--berry)';}
+  if(k==='done'){el.style.cssText='display:block;width:90px;height:72px;margin:0 auto 18px;color:#E9A3C0';}});
+
+addEventListener('load',()=>document.documentElement.classList.add('loaded'));
+setTimeout(()=>document.documentElement.classList.add('loaded'),1200);
+
+/* header, progress, dock */
+const hdr=$('#hdr'), prog=$('.progress'), dock=$('#dock'), mbar=$('#mbar');
+let lastY=0, ticking=false;
+function onScroll(){
+  const y=scrollY, h=document.documentElement.scrollHeight-innerHeight;
+  prog.style.transform=`scaleX(${h>0?y/h:0})`;
+  hdr.classList.toggle('scrolled',y>30);
+  hdr.classList.toggle('hide',y>lastY&&y>500&&!document.body.classList.contains('menu-open'));
+  const show=y>innerHeight*.6; dock.classList.toggle('show',show); mbar.classList.toggle('show',show);
+  lastY=y; meta(); ticking=false;
+}
+addEventListener('scroll',()=>{if(!ticking){requestAnimationFrame(onScroll);ticking=true}},{passive:true});
+
+/* menu */
+const mb=$('.menu-btn');
+mb.addEventListener('click',()=>{const o=document.body.classList.toggle('menu-open');mb.setAttribute('aria-expanded',o);mb.setAttribute('aria-label',o?'Menüyü kapat':'Menüyü aç');});
+$$('#mnav a').forEach(a=>a.addEventListener('click',()=>{document.body.classList.remove('menu-open');mb.setAttribute('aria-expanded','false')}));
+
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14,rootMargin:'0px 0px -40px 0px'});
+$$('.rv').forEach(el=>io.observe(el));
+
+/* sayaç */
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);const el=e.target,to=+el.dataset.to,dec=+(el.dataset.dec||0),sep=el.dataset.sep;
+  const fmt=v=>{let s=v.toFixed(dec).replace('.',',');if(sep)s=Math.round(v).toLocaleString('tr-TR');return s};
+  if(RM){el.textContent=fmt(to);return}const t0=performance.now(),d=1600;
+  (function f(t){const p=Math.min(1,(t-t0)/d),k=1-Math.pow(1-p,4);el.textContent=fmt(to*k);if(p<1)requestAnimationFrame(f)})(t0)}),{threshold:.6});
+$$('.cnt').forEach(el=>cio.observe(el));
+
+/* açık mı */
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Istanbul'}));
+const wd=now.getDay(), hr=now.getHours()+now.getMinutes()/60, open=wd>=1&&wd<=5&&hr>=8&&hr<18;
+$('#openTxt').textContent=open?'Şu an açık · 18:00\'e kadar':'Şu an kapalı · Hafta içi 08:00–18:00';
+if(!open)$('#openDot').classList.add('closed');
+const tli=$(`#hours li[data-d="${wd}"]`); if(tli)tli.classList.add('today');
+
+/* hero kelebekleri + paralaks */
+const drifts=$$('.bf.drift'); const hero=$('.hero'); let heroOn=true;
+new IntersectionObserver(e=>heroOn=e[0].isIntersecting).observe(hero);
+if(!RM){
+  const base=drifts.map(d=>({x:parseFloat(d.style.left),y:parseFloat(d.style.top)}));
+  (function loop(t){ if(heroOn){drifts.forEach((d,i)=>{const s=t/1000*(0.35+i*.12);const dx=Math.sin(s+i*2)*60+Math.sin(s*2.3)*14,dy=Math.cos(s*.8+i)*34;const r=Math.sin(s+i)*16;d.style.transform=`translate(${dx}px,${dy}px) rotate(${r}deg)`})} requestAnimationFrame(loop)})(0);
+  if(FINE){const arch=$('#arch');const fl=$$('.float');
+    hero.addEventListener('pointermove',e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;fl.forEach(f=>{const k=+f.dataset.depth;f.style.translate=`${x*k}px ${y*k}px`});$('.arch-frame img').style.translate=`${x*-12}px ${y*-12}px`});}
+}
+
+/* metamorfoz */
+const metaSec=$('.meta'), mwL=$('#mwL'), mwR=$('#mwR'), stages=$$('#stages li'), cap=$('#metaCap');
+const caps=['güven','merak','beceri','kanatlanma'];
+function meta(){
+  if(RM){mwL.style.transform=mwR.style.transform='none';return}
+  const r=metaSec.getBoundingClientRect(), tot=r.height-innerHeight; if(r.top>innerHeight||r.bottom<0)return;
+  const p=Math.min(1,Math.max(0,-r.top/tot));
+  const open=.12+.88*Math.min(1,p*1.25);
+  mwL.style.transform=`scaleX(${open}) rotate(${(1-open)*-12}deg)`; mwR.style.transform=`scaleX(${open}) rotate(${(1-open)*12}deg)`;
+  const i=Math.min(3,Math.floor(p*4)); stages.forEach((s,j)=>s.classList.toggle('on',j===i)); cap.textContent=caps[i];
+}
+meta();
+
+/* tilt + mıknatıs + imleç */
+if(FINE&&!RM){
+  $$('.tilt').forEach(c=>{c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;c.style.setProperty('--mx',x*100+'%');c.style.setProperty('--my',y*100+'%');c.style.transform=`perspective(900px) rotateX(${(.5-y)*6}deg) rotateY(${(x-.5)*8}deg) translateY(-4px)`});c.addEventListener('pointerleave',()=>c.style.transform='')});
+  $$('.mag').forEach(b=>{b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.18}px,${(e.clientY-r.top-r.height/2)*.28}px)`});b.addEventListener('pointerleave',()=>b.style.transform='')});
+  const cur=$('.cur');let cx=0,cy=0,tx=0,ty=0;
+  addEventListener('pointermove',e=>{tx=e.clientX;ty=e.clientY;cur.style.opacity=1},{passive:true});
+  document.addEventListener('pointerleave',()=>cur.style.opacity=0);
+  $$('a,button,label,.track').forEach(el=>{el.addEventListener('pointerenter',()=>cur.classList.add('big'));el.addEventListener('pointerleave',()=>cur.classList.remove('big'))});
+  (function f(){cx+=(tx-cx)*.18;cy+=(ty-cy)*.18;cur.style.transform=`translate(${cx}px,${cy}px)`;requestAnimationFrame(f)})();
+}
+
+/* galeri */
+const gal=$('#gal'), lb=$('#lb');
+$$('button',gal).forEach(b=>b.addEventListener('click',()=>{
+  if(!b.classList.contains('act')){$$('button',gal).forEach(x=>x.classList.remove('act'));b.classList.add('act');return}
+  if(b.dataset.full){$('img',lb).src=b.dataset.full;$('img',lb).alt=$('img',b).alt;$('p',lb).textContent=$('.lab',b).lastChild.textContent;lb.showModal()}
+}));
+if(FINE)$$('button',gal).forEach(b=>b.addEventListener('pointerenter',()=>{$$('button',gal).forEach(x=>x.classList.remove('act'));b.classList.add('act')}));
+$('.x',lb).addEventListener('click',()=>lb.close());
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+
+/* yorum kaydırma */
+const tr=$('#track'), cards=$$('.rcard',tr), dots=$('#dots');
+cards.forEach(()=>dots.appendChild(document.createElement('i')));
+const step=()=>cards[0].getBoundingClientRect().width+18;
+$('#prev').onclick=()=>tr.scrollBy({left:-step(),behavior:RM?'auto':'smooth'});
+$('#next').onclick=()=>tr.scrollBy({left:step(),behavior:RM?'auto':'smooth'});
+function upd(){const max=tr.scrollWidth-tr.clientWidth;$('#prev').disabled=tr.scrollLeft<4;$('#next').disabled=tr.scrollLeft>max-4;
+  const i=Math.round(tr.scrollLeft/step());$$('i',dots).forEach((d,j)=>d.classList.toggle('on',j===Math.min(i,cards.length-1)))}
+tr.addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true});upd();addEventListener('resize',upd);
+tr.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();$('#next').click()}if(e.key==='ArrowLeft'){e.preventDefault();$('#prev').click()}});
+let dn=false,sx=0,sl=0,moved=0;
+tr.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;dn=true;sx=e.clientX;sl=tr.scrollLeft;moved=0});
+addEventListener('pointermove',e=>{if(!dn)return;const d=e.clientX-sx;moved=Math.abs(d);if(moved>4)tr.classList.add('drag');tr.scrollLeft=sl-d});
+addEventListener('pointerup',()=>{if(!dn)return;dn=false;tr.classList.remove('drag');const i=Math.round(tr.scrollLeft/step());tr.scrollTo({left:i*step(),behavior:RM?'auto':'smooth'})});
+
+/* harita */
+$('#loadMap').addEventListener('click',()=>{$('#mapbox').innerHTML='<iframe title="Buse Kreş Anaokulu konumu — Google Haritalar" src="https://www.google.com/maps?q=39.978364,32.811507&z=17&hl=tr&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>'});
+
+/* ön kayıt */
+const form=$('#form'), steps=$$('.step',form), back=$('#back'), nxt=$('#next1'), fnav=$('#fnav');
+let cur=0;
+// günler: önümüzdeki 10 iş günü
+const gunAd=['Pazar','Pazartesi','Salı','Çarşamba','Perşembe','Cuma','Cumartesi'], ayAd=['Oca','Şub','Mar','Nis','May','Haz','Tem','Ağu','Eyl','Eki','Kas','Ara'];
+const days=$('#days'); let d=new Date(now); d.setDate(d.getDate()+1); let n=0;
+while(n<10){const w=d.getDay(); if(w>0&&w<6){const id='g'+n, v=`${d.getDate()} ${ayAd[d.getMonth()]} ${gunAd[w]}`;
+  days.insertAdjacentHTML('beforeend',`<div class="chip"><input type="radio" name="gun" id="${id}" value="${v}"><label for="${id}"><small>${gunAd[w].slice(0,3)}</small><b>${d.getDate()}</b><small>${ayAd[d.getMonth()]}</small></label></div>`);n++}
+  d.setDate(d.getDate()+1)}
+const val=nm=>{const c=$(`[name="${nm}"]:checked`,form);return c?c.value:''};
+const tel=$('#tel'), veli=$('#veli');
+function telOK(v){const s=v.replace(/\D/g,'').replace(/^90/,'').replace(/^0/,'');return /^[2-5]\d{9}$/.test(s)}
+tel.addEventListener('input',()=>{let s=tel.value.replace(/\D/g,'').slice(0,11);if(s&&s[0]!=='0')s=('0'+s).slice(0,11);tel.value=s.replace(/^(\d{4})(\d{0,3})(\d{0,2})(\d{0,2}).*/,(m,a,b,c,e)=>[a,b,c,e].filter(Boolean).join(' '));tel.closest('.field').classList.remove('err')});
+veli.addEventListener('input',()=>veli.closest('.field').classList.remove('err'));
+function err(k,show){const e=$(`[data-err="${k}"]`,form);if(e)e.classList.toggle('show',show)}
+function check(i){
+  if(i===0){const ok=!!val('yas');err('yas',!ok);return ok}
+  if(i===1){const ok=!!val('donem');err('donem',!ok);return ok}
+  if(i===2){let ok=true;if(veli.value.trim().length<2){veli.closest('.field').classList.add('err');ok=false}if(!telOK(tel.value)){tel.closest('.field').classList.add('err');ok=false}if(!ok)(veli.value.trim().length<2?veli:tel).focus();return ok}
+  if(i===3){const ok=!!val('gun');err('gun',!ok);return ok}
+  return true}
+function setSum(id,v){const el=$(id);if(el.textContent!==v){el.textContent=v||'—';el.classList.add('new');setTimeout(()=>el.classList.remove('new'),900)}}
+form.addEventListener('change',e=>{const t=e.target;err(t.name,false);
+  setSum('#s-yas',val('yas'));setSum('#s-donem',val('donem'));setSum('#s-gun',[val('gun'),val('saat')].filter(Boolean).join(' · '));
+  if(t.type==='radio'&&['yas','donem'].includes(t.name)&&!RM)setTimeout(()=>{if(steps[cur].contains(t))go(1)},380)});
+veli.addEventListener('change',()=>setSum('#s-veli',veli.value.trim()));
+function esc(s){return s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function data(){return [['Yaş grubu',val('yas')],['Başlangıç',val('donem')],['Veli',veli.value.trim()],['Telefon',tel.value.trim()],['Çocuğun adı',$('#cocuk').value.trim()],['Tanışma ziyareti',[val('gun'),val('saat')].filter(Boolean).join(', ')],['Not',$('#not').value.trim()]].filter(r=>r[1])}
+function show(i,dir){steps.forEach((s,j)=>{s.classList.toggle('on',j===i);s.classList.toggle('back',j===i&&dir<0)});cur=i;
+  const total=5, k=Math.min(i,4);$('#stepNo').textContent=k+1;$('#stepName').textContent=steps[i].dataset.name;
+  const w=((k+1)/total*100);$('#bar').style.width=w+'%';$('#pbf').style.left=w+'%';
+  back.hidden=i===0; fnav.style.display=i>=4?'none':'flex';
+  if(i===4)$('#recap').innerHTML=data().map(r=>`<div><span>${r[0]}</span><b>${esc(r[1])}</b></div>`).join('');
+  if(i===4) fnav.style.display='flex', nxt.style.display='none'; else nxt.style.display='';
+  if(i===5) fnav.style.display='none';
+  const top=form.getBoundingClientRect().top; if(top<0||top>innerHeight*.6)form.scrollIntoView({behavior:RM?'auto':'smooth',block:'start'});
+  const f=$('input,textarea',steps[i]); if(f&&dir!==0)setTimeout(()=>f.focus({preventScroll:true}),RM?0:350)}
+function go(dir){if(dir>0&&!check(cur))return;show(Math.max(0,Math.min(5,cur+dir)),dir)}
+nxt.addEventListener('click',()=>go(1)); back.addEventListener('click',()=>go(-1));
+form.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.tagName!=='TEXTAREA'&&cur<4){e.preventDefault();go(1)}});
+form.addEventListener('submit',e=>e.preventDefault());
+function msg(){return 'Merhaba Buse Kreş Anaokulu, web sitenizden ön kayıt talebi iletiyorum:\n'+data().map(r=>`• ${r[0]}: ${r[1]}`).join('\n')+'\nTanışma ziyareti için dönüşünüzü bekliyorum. Teşekkürler.'}
+$$('[data-send]',form).forEach(b=>b.addEventListener('click',()=>{
+  if(!$('#kvkk').checked){err('kvkk',true);return}err('kvkk',false);
+  const t=encodeURIComponent(msg());
+  if(b.dataset.send==='wa')window.open(`https://wa.me/${WA}?text=${t}`,'_blank','noopener');
+  else{const ios=/iPhone|iPad|iPod/.test(navigator.userAgent);location.href=`sms:+${WA}${ios?'&':'?'}body=${t}`}
+  show(5,1)}));
+$('#kvkk').addEventListener('change',()=>err('kvkk',false));
+$('#restart').addEventListener('click',()=>{form.reset();['#s-yas','#s-donem','#s-veli','#s-gun'].forEach(s=>$(s).textContent='—');show(0,-1)});
+show(0,0);
+onScroll();
+})();
+</script>
+</body>
+</html>
